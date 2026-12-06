@@ -1,6 +1,6 @@
 streamlit==1.56.0
 opencv-python-headless
-mediapipe==0.10.15
+mediapipe==0.10.14
 numpy
 pandas
 fastdtw
