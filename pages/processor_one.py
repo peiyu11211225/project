@@ -480,7 +480,7 @@ class PoseProcessor:
                     end = i
                     break
 
-            start = max(0, start - 15)
+            start = max(0, start - 10)
             end = min(len(df_filled) - 1, end + 35)
 
             if (end - start) < 45:
